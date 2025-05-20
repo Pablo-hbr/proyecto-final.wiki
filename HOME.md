@@ -12,11 +12,11 @@ Nada más registrarse, el usuario selecciona el idioma que desea aprender (franc
 ## 🎓 2. Acceso a Recursos Educativos Personalizados
 Cada alumno puede trabajar a su ritmo con tres tipos de recursos integrados en su página personal:
 
-_**Flashcards interactivas: **_ideales para memorizar vocabulario de forma visual y dinámica.
+_**Flashcards interactivas:**_ ideales para memorizar vocabulario de forma visual y dinámica.
 
 _**Material multimedia:**_ vídeos y audios seleccionados específicamente para reforzar la comprensión oral.
 
-_**Test de vocabulario: **_ejercicios autocorregibles con feedback en pantalla (colores y mensajes), que convierten el repaso en una experiencia intuitiva.
+_**Test de vocabulario:**_ ejercicios autocorregibles con feedback en pantalla (colores y mensajes), que convierten el repaso en una experiencia intuitiva.
 
 🔹 Esto convierte la plataforma en una herramienta completa, que cubre las principales competencias del aprendizaje de idiomas.
 
