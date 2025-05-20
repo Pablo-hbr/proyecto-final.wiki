@@ -1,4 +1,4 @@
-# Academia de Idiomas Online
+# NUESTRO PITCH A FUTUROS INVERSORES O FONDOS DE VC
 
 En un mundo globalizado donde aprender idiomas ya no es solo una ventaja, sino una necesidad real para viajar, trabajar o comunicarse eficazmente, nuestra aplicación nace con una misión clara: hacer que el aprendizaje de idiomas sea accesible, visual, interactivo y autónomo para cualquier usuario.
 
