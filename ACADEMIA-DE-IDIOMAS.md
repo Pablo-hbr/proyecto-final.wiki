@@ -1,6 +1,6 @@
 # 🌐 Academia de Idiomas – Sistema de Gestión Web
 
-Este proyecto es el resultado del trabajo final de la asignatura **Programación de Aplicaciones Telemáticas (PAT)**. Se trata de una aplicación web diseñada para gestionar las operaciones de una academia de idiomas, tanto a nivel administrativo como de experiencia del usuario final.
+Este proyecto de Github se trata de una aplicación web diseñada para gestionar las operaciones de una academia de idiomas, tanto a nivel administrativo como de experiencia del usuario final.
 
 ---
 
