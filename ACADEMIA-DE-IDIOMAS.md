@@ -40,7 +40,7 @@ Crear una plataforma web intuitiva que permita:
 
 Se puede acceder a la aplicación desplegada en Render en el siguiente enlace:
 
-
+https://academiaidiomaspat.onrender.com/inicio.html
 
 
 ---
