@@ -1,8 +1,3 @@
-##  Estructura del Repositorio y Organización del Código
-
-El proyecto sigue una estructura típica de aplicaciones Spring Boot, organizada según el modelo MVC:
-
-
 ---
 
 ##  Diseño General de la Aplicación
@@ -17,7 +12,7 @@ La aplicación está diseñada como un sistema de gestión de academia de idioma
 
 ##  Arquitectura
 
-Se utiliza una arquitectura **MVC (Model-View-Controller)**:
+El proyecto sigue una estructura típica de aplicaciones Spring Boot, organizada según el modelo **MVC (Model-View-Controller)**:
 
 - **Model**: entidades (`Usuario`, `Clase`, `Token`) y modelos (`Idioma`, `Perfil`, etc.).
 - **View**: páginas HTML con JS y CSS ubicadas en `static/`.
