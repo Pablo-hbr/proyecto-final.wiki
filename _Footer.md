@@ -7,25 +7,25 @@ La plataforma está diseñada con dos tipos de usuarios principales: alumnos, qu
 ## 👨‍🎓 1. Registro y Acceso del Alumno
 Nada más registrarse, el usuario selecciona el idioma que desea aprender (francés, inglés, alemán o italiano). A partir de ese momento, la experiencia se adapta automáticamente a su elección: al iniciar sesión, accede directamente a su espacio de aprendizaje, sin configuraciones adicionales ni pasos complejos.
 
-🔹 Esto mejora la usabilidad y favorece la retención de usuarios desde el primer contacto.
+🔹 Esto mejora la **usabilidad y favorece la retención** de usuarios desde el primer contacto.
 
 ## 🎓 2. Acceso a Recursos Educativos Personalizados
 Cada alumno puede trabajar a su ritmo con tres tipos de recursos integrados en su página personal:
 
-Flashcards interactivas: ideales para memorizar vocabulario de forma visual y dinámica.
+_**Flashcards interactivas: **_ideales para memorizar vocabulario de forma visual y dinámica.
 
-Material multimedia: vídeos y audios seleccionados específicamente para reforzar la comprensión oral.
+_**Material multimedia:**_ vídeos y audios seleccionados específicamente para reforzar la comprensión oral.
 
-Test de vocabulario: ejercicios autocorregibles con feedback en pantalla (colores y mensajes), que convierten el repaso en una experiencia intuitiva.
+_**Test de vocabulario: **_ejercicios autocorregibles con feedback en pantalla (colores y mensajes), que convierten el repaso en una experiencia intuitiva.
 
 🔹 Esto convierte la plataforma en una herramienta completa, que cubre las principales competencias del aprendizaje de idiomas.
 
 ## 🧑‍💻 3. Gestión de la Cuenta del Alumno
 Entendemos la importancia de la autonomía del usuario. Por eso, el alumno puede:
 
-Cerrar sesión con un solo clic.
+**Cerrar sesión **con un solo clic.
 
-Darse de baja del sistema si lo desea.
+**Darse de baja **del sistema si lo desea.
 
 🔹 Esto transmite transparencia y confianza en la gestión de datos personales.
 
