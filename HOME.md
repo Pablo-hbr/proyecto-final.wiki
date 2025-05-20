@@ -23,9 +23,9 @@ _**Test de vocabulario:**_ ejercicios autocorregibles con feedback en pantalla (
 ## 🧑‍💻 3. Gestión de la Cuenta del Alumno
 Entendemos la importancia de la autonomía del usuario. Por eso, el alumno puede:
 
-**Cerrar sesión **con un solo clic.
+_**Cerrar sesión **_ con un solo clic.
 
-**Darse de baja **del sistema si lo desea.
+_**Darse de baja **_ del sistema si lo desea.
 
 🔹 Esto transmite transparencia y confianza en la gestión de datos personales.
 
